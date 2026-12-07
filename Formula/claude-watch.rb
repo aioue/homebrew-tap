@@ -3,7 +3,7 @@ class ClaudeWatch < Formula
   homepage "https://github.com/aioue/claude-watch"
   url "https://github.com/aioue/claude-watch/archive/refs/tags/v0.1.0.tar.gz"
   # update after tagging: curl -sL <url> | shasum -a 256
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "7f2a0f445e4c98218543b88bb846dabd60d15294e2e5d8d873b6f0be3c5ee1ed"
   license "MIT"
 
   # Stdlib-only package: no virtualenv or pip resources needed. The wrapper
