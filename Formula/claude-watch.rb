@@ -1,9 +1,9 @@
 class ClaudeWatch < Formula
   desc "Terminal monitor for Claude Code prompt-cache, plan usage and sign-in expiry"
   homepage "https://github.com/aioue/claude-watch"
-  url "https://github.com/aioue/claude-watch/archive/refs/tags/v1.1.2.tar.gz"
+  url "https://github.com/aioue/claude-watch/archive/refs/tags/v1.1.3.tar.gz"
   # update after tagging: curl -sL <url> | shasum -a 256
-  sha256 "c70993591fb78259da3f7550d5266ed3df56bc00ebec438c95a6b28c96800d89"
+  sha256 "4dbed16fe803141dddb27f0676303df3f977acfc03abaa5157ce0fe59c103682"
   license "MIT"
 
   # Stdlib-only package: no virtualenv or pip resources needed. The wrapper
