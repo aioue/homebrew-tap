@@ -39,7 +39,9 @@ class AdbPhoneMic < Formula
     # rewrite it to (its opt path). Homebrew's rewrite fails on it and would also break the app's
     # code signature.
     rnnoise = resource("rnnoise").cached_download
-    system "make", "RNNOISE_TARBALL=#{rnnoise}",
+    # VERSION: the release tarball has no git history for the Makefile to read the tag from.
+    system "make", "VERSION=#{version}",
+                   "RNNOISE_TARBALL=#{rnnoise}",
                    "BLACKHOLE_SRC=#{blackhole}",
                    "DYLIB_ID=#{opt_prefix}/Phone Mic.app/Contents/Resources/scrcpy-recorder-priority.dylib"
 
