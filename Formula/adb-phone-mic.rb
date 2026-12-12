@@ -1,9 +1,9 @@
 class AdbPhoneMic < Formula
   desc "Android phone as a Mac microphone over adb, one audio device per phone"
   homepage "https://aioue.net/adb-phone-mic/"
-  url "https://github.com/aioue/adb-phone-mic/archive/refs/tags/v0.1.0.tar.gz"
+  url "https://github.com/aioue/adb-phone-mic/archive/refs/tags/v0.1.1.tar.gz"
   # update after tagging: curl -sL <url> | shasum -a 256
-  sha256 "c643357a4f5811da9aeccf1f8129c78cf531b701da993b9a7f6e050830037168"
+  sha256 "848d3e5bb767df3a3b0574de88bf728dc97f72d93c37b69a8826052f0894639b"
   # MIT is the app. driver/build-driver.sh is GPL-3.0-only (it patches BlackHole's GPL source, and the
   # built PhoneMic<N>.driver bundles are modified copies of it). RNNoise (BSD-3-Clause) is linked
   # into the app, which ships its notice. all_of because a user gets all three.
